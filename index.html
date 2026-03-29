@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Netflix</title>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="conteudo-principal">
+        <!-- Título principal da página -->
+        <h1>Quem está assistindo?</h1>
+        <!-- Lista de perfis exibidos como cards clicáveis -->
+        <ul class="lista-perfis">
+            <!-- perfil 1 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil tema-cris" aria-hidden="true">
+                            <span class="icone-avatar">
+                            <!-- Imagem do perfil é o avatar clicável; width/height são backup de tamanho -->
+                            <img src="assets/1.jfif" alt="Perfil de Luiza" width="128" height="128">
+                        </span>
+                    </span>
+                    <figcaption class="nome-perfil">Luiza</figcaption>
+                </figure>
+                </a>
+            </li>
+
+            <!-- perfil 2 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil tema-cris" aria-hidden="true">
+                            <span class="icone-avatar">
+                                <img src="assets/2.jfif" alt="Perfil de Arthur" width="128" height="128">
+                            </span>
+                        </span>
+                        <figcaption class="nome-perfil">Arthur</figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <!-- perfil 3 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil tema-cris" aria-hidden="true">
+                            <span class="icone-avatar">
+                                <img src="assets/3.jfif" alt="Perfil de Priscilla" width="128" height="128">
+                            </span>
+                        </span>
+                        <figcaption class="nome-perfil">Priscilla</figcaption>
+                    </figure>
+                </a>
+            </li>
+            <!-- perfil 4 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil tema-cris" aria-hidden="true">
+                            <span class="icone-avatar">
+                                <img src="assets/4.jfif" alt="Perfil de Thiago" width="128" height="128">
+                            </span>
+                        </span>
+                        <figcaption class="nome-perfil">Thiago</figcaption>
+                    </figure>
+                </a>
+            </li>
+        </ul>
+
+
+        <section class="gerenciar">
+            <button type="button" class="botao-gerenciar">Gerenciar perfis</button>
+        </section>
+
+    </main>
+
+    <!-- Script que salva perfil ativo no localStorage e redireciona para /catalogo -->
+    <script src="js/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+/* Página inteira: cor de fundo, cor de texto, layout centralizado, altura total, fonte */
+body {
+    background-color: #141414;
+    color: #fff;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Geist', sans-serif;
+}
+
+/* Container principal com largura máxima e padding */
+.conteudo-principal {
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+/* Título de topo responsivo, espaçamento e peso */
+h1 {
+    font-size: 3.5vw;
+    font-weight: 300;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* Lista de perfis como grid flexível com espaçamento e responsividade */
+.lista-perfis {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2vw;
+    margin-bottom: 50px;
+    list-style: none;
+    padding: 0;
+}
+
+/* Cada item de perfil tem largura adaptativa com limites */
+.item-perfil {
+    width: 10vw;
+    min-width: 120px;
+    max-width: 200px;
+}
+
+/* Link do perfil alinha itens verticalmente e remove sublinhado */
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ---------- AVATAR ---------- */
+
+/* Container do avatar (figura) centraliza vertical e horizontalmente */
+.avatar-container {
+    margin: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Box circular com tamanho fixo para padronizar fotos */
+.imagem-perfil {
+    width: 110px;
+    height: 110px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* Interno responsivo para ocupar todo o pai */
+.icone-avatar {
+    width: 100%;
+    height: 100%;
+}
+
+/* Imagem cobre inteiro, mantendo aspecto e com outline animado */
+.icone-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    outline: 2px solid transparent;
+    /* reserva espaço */
+    transition: outline-color 0.3s;
+}
+
+
+/* ---------- NOME ---------- */
+
+/* Texto do nome com fonte responsiva e transição de cor no hover */
+.nome-perfil {
+    font-size: 2.0vw;
+    margin-top: 8px;
+    color: #808080;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+/* ---------- HOVER UNIFICADO ---------- */
+
+/* Highlight na borda da imagem ao passar o mouse */
+.perfil:hover img {
+    outline-color: #fff;
+}
+
+/* Nome do perfil muda para branco no hover */
+.perfil:hover .nome-perfil {
+    color: #fff;
+}
+
+/* ---------- GERENCIAR ---------- */
+
+/* Seção de botão gerenciar perfis */
+.gerenciar {
+    margin-top: 20px;
+}
+
+/* Botão transparente com borda, padding e transição suave */
+.botao-gerenciar {
+    background: transparent;
+    border: 1px solid grey;
+    color: grey;
+    padding: 10px 30px;
+    font-size: 1vw;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    font-weight: 200;
+    transition: all 0.3s;
+}
+
+/* Hover do botão muda cor e borda */
+.botao-gerenciar:hover {
+    border-color: #e5e5e5;
+    color: #e5e5e5;
+}
